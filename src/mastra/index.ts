@@ -26,5 +26,5 @@ export const mastra = new Mastra({
     mcpServers: {
         storyblokMcpServer
     },
-    deployer: new NetlifyDeployer(),
+      deployer: new NetlifyDeployer(),
 });
